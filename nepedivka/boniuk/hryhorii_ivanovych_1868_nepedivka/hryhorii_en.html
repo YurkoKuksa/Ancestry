@@ -1,0 +1,2275 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Григорій Іванович (Онисимович) Бонюк · 1868–1919</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Ruslan+Display&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      document.documentElement.classList.add("intro-on");
+    </script>
+    <noscript>
+      <style>
+        #intro {
+          display: none !important;
+        }
+        html.intro-on .page {
+          visibility: visible !important;
+        }
+        html.intro-on,
+        html.intro-on body {
+          overflow: auto !important;
+        }
+      </style>
+    </noscript>
+    <style>
+      :root {
+        --bg: #d7cbaa;
+        --paper: #f4eedb;
+        --paper-edge: #c8b98e;
+        --ink: #2a2116;
+        --ink-soft: #6c5f47;
+        --gold: #a1802f;
+        --oxblood: #7c3a3a;
+        --male-bg: #2e4a68;
+        --female-bg: #d8ab9e;
+        --memorial: #4a4238;
+        --flag: #b23a3a;
+      }
+      * {
+        box-sizing: border-box;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      html.intro-on,
+      html.intro-on body {
+        overflow: hidden;
+      }
+      html.intro-on .page {
+        visibility: hidden;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Spectral", Georgia, "Times New Roman", serif;
+        color: var(--ink);
+        background-color: var(--bg);
+        background-image:
+          radial-gradient(
+            ellipse 80% 55% at 50% 0%,
+            rgba(247, 236, 200, 0.95) 0%,
+            rgba(247, 236, 200, 0) 70%
+          ),
+          radial-gradient(
+            ellipse 55% 45% at 100% 100%,
+            rgba(124, 58, 58, 0.2) 0%,
+            rgba(124, 58, 58, 0) 70%
+          ),
+          radial-gradient(
+            ellipse 55% 45% at 0% 100%,
+            rgba(161, 128, 47, 0.28) 0%,
+            rgba(161, 128, 47, 0) 70%
+          ),
+          repeating-linear-gradient(
+            0deg,
+            rgba(0, 0, 0, 0.022) 0px,
+            rgba(0, 0, 0, 0.022) 1px,
+            transparent 1px,
+            transparent 3px
+          ),
+          linear-gradient(180deg, #e6d8ae 0%, #d7cbaa 45%, #c6b280 100%);
+        background-attachment: fixed;
+      }
+
+      /* ---------- decorative background ---------- */
+      .bg-art {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        width: 100%;
+        height: 36vh;
+        z-index: 0;
+        opacity: 0.3;
+        pointer-events: none;
+        mix-blend-mode: multiply;
+      }
+      .side-stitch {
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        width: 28px;
+        height: 100%;
+        z-index: 1;
+        opacity: 0.85;
+        pointer-events: none;
+        display: none;
+      }
+      .side-stitch.left {
+        left: 0;
+      }
+      .side-stitch.right {
+        right: 0;
+      }
+      @media (min-width: 1000px) {
+        .side-stitch {
+          display: block;
+        }
+      }
+
+      .page {
+        position: relative;
+        z-index: 2;
+      }
+      .page.entered {
+        animation: pageIn 1.1s ease both;
+      }
+      @keyframes pageIn {
+        from {
+          opacity: 0;
+          transform: translateY(14px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+
+      /* ---------- intro video ---------- */
+      #intro {
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        background: #000;
+        transition: opacity 0.9s ease;
+      }
+      #intro.hide {
+        opacity: 0;
+        pointer-events: none;
+      }
+      #intro video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      #intro::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        box-shadow: inset 0 0 170px rgba(45, 28, 6, 0.7);
+      }
+      #introBar {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 3px;
+        width: 0;
+        background: var(--gold);
+        z-index: 3;
+      }
+      .intro-ui {
+        position: absolute;
+        right: 22px;
+        bottom: 22px;
+        z-index: 3;
+        display: flex;
+        gap: 10px;
+      }
+      .intro-btn {
+        background: rgba(28, 40, 54, 0.72);
+        color: #f1ead6;
+        border: 1px solid var(--gold);
+        font-family: inherit;
+        font-size: 15px;
+        padding: 10px 22px;
+        border-radius: 3px;
+        cursor: pointer;
+        letter-spacing: 0.3px;
+        backdrop-filter: blur(3px);
+        transition:
+          background 0.15s ease,
+          color 0.15s ease;
+      }
+      .intro-btn:hover {
+        background: var(--gold);
+        color: #1c2836;
+      }
+      /* ---------- audio narration ---------- */
+      .audio-btn {
+        position: fixed;
+        left: 22px;
+        bottom: 22px;
+        z-index: 30;
+        background: rgba(28, 40, 54, 0.88);
+        color: #f1ead6;
+        border: 1px solid var(--gold);
+        font-family: inherit;
+        font-size: 15px;
+        padding: 10px 18px;
+        border-radius: 3px;
+        cursor: pointer;
+        backdrop-filter: blur(3px);
+        transition:
+          background 0.15s ease,
+          color 0.15s ease;
+      }
+      .audio-btn:hover {
+        background: var(--gold);
+        color: #1c2836;
+      }
+      .audio-btn[hidden] {
+        display: none;
+      }
+      @media (max-width: 720px) {
+        .audio-btn {
+          left: 14px;
+          bottom: 14px;
+        }
+      }
+      /* ---------- header ---------- */
+      .page-header {
+        background: linear-gradient(180deg, #26364a, #1c2836);
+        color: #f1ead6;
+        padding: 24px 28px;
+        border-bottom: 4px double var(--gold);
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+      }
+      .header-inner {
+        max-width: 1160px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        flex-wrap: wrap;
+      }
+      .header-inner h1 {
+        font-family: "Ruslan Display", "Spectral", serif;
+        font-weight: 400;
+        font-size: clamp(20px, 2.6vw, 32px);
+        margin: 0 0 4px;
+        letter-spacing: 0.4px;
+      }
+      .header-inner .subtitle {
+        margin: 0;
+        font-style: italic;
+        color: #cbd3da;
+        font-size: 14.5px;
+      }
+      .header-actions {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .home-btn {
+        background: transparent;
+        color: #f1ead6;
+        border: 1px solid #a1802f;
+        font-family: inherit;
+        font-size: 15px;
+        padding: 10px 20px;
+        border-radius: 3px;
+        cursor: pointer;
+        white-space: nowrap;
+        text-decoration: none;
+        display: inline-block;
+        transition:
+          background 0.15s ease,
+          color 0.15s ease;
+      }
+      .home-btn:hover {
+        background: #a1802f;
+        color: #1c2836;
+      }
+      .home-btn-small {
+        display: none;
+      }
+      .print-btn {
+        background: var(--oxblood);
+        color: #f4eedb;
+        border: 1px solid #9a5252;
+        font-family: inherit;
+        font-size: 15px;
+        padding: 10px 20px;
+        border-radius: 3px;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: background 0.15s ease;
+      }
+      .print-btn:hover {
+        background: #8f4444;
+      }
+
+      /* ---------- layout ---------- */
+      .wrap {
+        max-width: 1160px;
+        margin: 0 auto;
+        padding: 34px 44px 90px;
+      }
+
+      .card {
+        background: rgba(244, 238, 219, 0.94);
+        border: 1px solid var(--paper-edge);
+        border-radius: 4px;
+        box-shadow:
+          0 10px 30px rgba(60, 40, 10, 0.18),
+          inset 0 0 0 5px var(--paper),
+          inset 0 0 0 6px var(--paper-edge);
+        padding: 36px 42px;
+        margin: 0 0 34px;
+        scroll-margin-top: 150px;
+      }
+
+      /* ---------- hero ---------- */
+      .hero {
+        padding: 0;
+        overflow: hidden;
+      }
+      .hero-scene {
+        display: block;
+        width: 100%;
+        height: 270px;
+        border-bottom: 1px solid var(--paper-edge);
+      }
+      .stitch {
+        display: block;
+        width: 100%;
+        height: 28px;
+        background: var(--paper);
+      }
+      .stitch.small {
+        height: 14px;
+      }
+      .hero-body {
+        display: grid;
+        grid-template-columns: 230px 1fr;
+        gap: 38px;
+        padding: 34px 42px 38px;
+        align-items: start;
+      }
+      .photo-frame {
+        width: 214px;
+        margin: 6px auto 0;
+        padding: 11px 11px 40px;
+        background: #f7f0dc;
+        border: 1px solid #b8a77a;
+        box-shadow: 0 10px 22px rgba(0, 0, 0, 0.32);
+        transform: rotate(-1.6deg);
+        position: relative;
+      }
+      .photo-frame img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 3 / 4;
+        object-fit: cover;
+        filter: sepia(0.55) contrast(1.05);
+        border: 1px solid rgba(0, 0, 0, 0.35);
+      }
+      .photo-frame .cap {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 11px;
+        text-align: center;
+        font-family: "Marck Script", cursive;
+        font-size: 17px;
+        color: var(--ink-soft);
+      }
+      .photo-frame.missing img {
+        display: none;
+      }
+      .photo-frame.missing::before {
+        content: "Фото";
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        aspect-ratio: 3 / 4;
+        border: 1.5px dashed var(--gold);
+        color: var(--gold);
+        font-style: italic;
+      }
+      .old-name {
+        font-family: "Marck Script", cursive;
+        font-size: 34px;
+        color: var(--oxblood);
+        margin: 0 0 2px;
+        line-height: 1.15;
+      }
+      .hero-title {
+        font-family: "Ruslan Display", "Spectral", serif;
+        font-weight: 400;
+        font-size: clamp(26px, 3.2vw, 38px);
+        margin: 0 0 6px;
+        line-height: 1.15;
+      }
+      .life-dates {
+        font-style: italic;
+        color: var(--ink-soft);
+        font-size: 16px;
+        margin: 0 0 14px;
+      }
+      .village {
+        display: inline-block;
+        font-size: 13.5px;
+        letter-spacing: 0.4px;
+        color: var(--oxblood);
+        border-top: 1px solid var(--gold);
+        border-bottom: 1px solid var(--gold);
+        padding: 5px 2px;
+        margin: 0 0 18px;
+      }
+      .facts {
+        display: grid;
+        grid-template-columns: 120px 1fr;
+        gap: 8px 16px;
+        margin: 0;
+        font-size: 14.5px;
+        line-height: 1.5;
+      }
+      .facts dt {
+        color: var(--ink-soft);
+        font-style: italic;
+      }
+      .facts dd {
+        margin: 0;
+      }
+
+      /* ---------- toc ---------- */
+      .toc {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 22px;
+        padding: 16px 22px;
+        margin: 0 0 34px;
+        background: rgba(244, 238, 219, 0.88);
+        border: 1px solid var(--paper-edge);
+        border-radius: 4px;
+      }
+      .toc a {
+        color: var(--oxblood);
+        text-decoration: none;
+        font-size: 14.5px;
+        border-bottom: 1px dotted var(--oxblood);
+      }
+      .toc a:hover {
+        color: var(--ink);
+      }
+
+      /* ---------- section typography ---------- */
+      h2.sec-title {
+        font-family: "Ruslan Display", "Spectral", serif;
+        font-weight: 400;
+        font-size: 29px;
+        color: var(--oxblood);
+        margin: 0 0 22px;
+        padding-bottom: 10px;
+        border-bottom: 3px double var(--gold);
+      }
+      h2.sec-title::before {
+        content: "❦";
+        color: var(--gold);
+        margin-right: 12px;
+        font-family: "Spectral", serif;
+      }
+      h3.sub-title {
+        font-size: 19px;
+        font-weight: 600;
+        margin: 30px 0 10px;
+        color: var(--ink);
+      }
+      .card p {
+        font-size: 16px;
+        line-height: 1.72;
+        margin: 0 0 14px;
+        max-width: 860px;
+      }
+      .card ul {
+        font-size: 16px;
+        line-height: 1.7;
+        max-width: 860px;
+        padding-left: 22px;
+      }
+      .card a {
+        color: var(--oxblood);
+      }
+
+      .callout {
+        border-left: 4px solid var(--gold);
+        background: rgba(161, 128, 47, 0.09);
+        padding: 14px 20px;
+        margin: 20px 0;
+        border-radius: 0 4px 4px 0;
+        max-width: 860px;
+      }
+      .callout p {
+        margin: 0 0 8px;
+        font-size: 15px;
+        font-style: italic;
+      }
+      .callout p:last-child {
+        margin: 0;
+      }
+      .callout.mystery {
+        border-left-color: var(--oxblood);
+        background: rgba(124, 58, 58, 0.07);
+      }
+      .sic {
+        color: var(--flag);
+        font-size: 13px;
+        font-style: italic;
+      }
+
+      /* ---------- documents ---------- */
+      .docs {
+        display: grid;
+        gap: 18px;
+        margin: 22px 0 8px;
+      }
+      .docs.two {
+        grid-template-columns: 1fr 1fr;
+      }
+      a.doc {
+        text-decoration: none;
+        color: inherit;
+        display: block;
+      }
+      .metrick-wide-photo {
+        margin: 0;
+        padding: 9px 9px 10px;
+        background: #f7f0dc;
+        border: 1px solid #b8a77a;
+        box-shadow: 0 6px 16px rgba(60, 40, 10, 0.25);
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+      a.doc:hover .metrick-wide-photo {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 24px rgba(60, 40, 10, 0.32);
+      }
+      .metrick-wide-photo img {
+        display: block;
+        width: 100%;
+        height: auto;
+        filter: sepia(0.25);
+        border: 1px solid rgba(0, 0, 0, 0.3);
+      }
+      .metrick-wide-photo figcaption {
+        margin-top: 8px;
+        font-size: 12.5px;
+        font-style: italic;
+        color: var(--ink-soft);
+        text-align: center;
+      }
+      .metrick-wide-photo.missing img {
+        display: none;
+      }
+      .metrick-wide-photo.missing::before {
+        content: "Скан документа: " attr(data-file);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 130px;
+        padding: 10px;
+        text-align: center;
+        border: 1.5px dashed var(--gold);
+        color: var(--gold);
+        font-style: italic;
+        font-size: 13.5px;
+      }
+
+      /* ---------- people cards ---------- */
+      .pair {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+        margin: 6px 0 18px;
+        max-width: 860px;
+      }
+      .person-card {
+        padding: 14px 18px;
+        border: 1px solid rgba(0, 0, 0, 0.25);
+        border-radius: 4px;
+        box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.12);
+      }
+      .person-card.male {
+        background: var(--male-bg);
+        color: #f1ead6;
+      }
+      .person-card.female {
+        background: var(--female-bg);
+        color: #3a241d;
+      }
+      .person-card .pc-name {
+        font-weight: 600;
+        font-size: 16px;
+      }
+      .person-card .pc-old {
+        font-family: "Marck Script", cursive;
+        font-size: 17px;
+        opacity: 0.9;
+      }
+      .person-card .pc-meta {
+        font-size: 13px;
+        margin-top: 4px;
+        opacity: 0.92;
+        line-height: 1.4;
+      }
+      .haplo {
+        display: inline-block;
+        margin-top: 8px;
+        padding: 2px 10px;
+        font-size: 11px;
+        border-radius: 10px;
+        border: 1px solid rgba(0, 0, 0, 0.3);
+        background: rgba(255, 255, 255, 0.35);
+        letter-spacing: 0.3px;
+      }
+
+      .kids {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 16px;
+        margin: 16px 0 6px;
+      }
+      .kid {
+        background: var(--paper);
+        border: 1px solid var(--paper-edge);
+        border-top: 4px solid var(--male-bg);
+        border-radius: 3px;
+        padding: 12px 16px 14px;
+        font-size: 14px;
+        line-height: 1.5;
+        box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.08);
+      }
+      .kid.f {
+        border-top-color: #c98a7a;
+      }
+      .kid.war {
+        border-top-color: var(--memorial);
+      }
+      .kid h4 {
+        margin: 0 0 2px;
+        font-size: 16.5px;
+      }
+      .kid .kd {
+        color: var(--oxblood);
+        font-size: 13px;
+        margin-bottom: 6px;
+      }
+      .kid .kn {
+        color: var(--ink-soft);
+        font-size: 13px;
+        font-style: italic;
+      }
+
+      table.cmp {
+        border-collapse: collapse;
+        margin: 18px 0 8px;
+        font-size: 14.5px;
+        max-width: 760px;
+        width: 100%;
+        background: var(--paper);
+      }
+      table.cmp th,
+      table.cmp td {
+        border: 1px solid var(--paper-edge);
+        padding: 9px 14px;
+        text-align: left;
+        vertical-align: top;
+      }
+      table.cmp th {
+        background: rgba(161, 128, 47, 0.14);
+        color: var(--oxblood);
+        font-weight: 600;
+      }
+
+      /* ---------- timeline ---------- */
+      .timeline {
+        list-style: none;
+        margin: 0;
+        padding: 0 0 0 30px;
+        position: relative;
+        column-count: 2;
+        column-gap: 46px;
+        max-width: none !important;
+      }
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: 9px;
+        top: 6px;
+        bottom: 6px;
+        width: 2px;
+        background: linear-gradient(180deg, var(--gold), var(--oxblood));
+        column-span: none;
+      }
+      .timeline li {
+        position: relative;
+        break-inside: avoid;
+        margin: 0 0 14px;
+        font-size: 15px;
+        line-height: 1.45;
+      }
+      .timeline li::before {
+        content: "";
+        position: absolute;
+        left: -27px;
+        top: 5px;
+        width: 11px;
+        height: 11px;
+        background: var(--paper);
+        border: 2px solid var(--oxblood);
+        transform: rotate(45deg);
+      }
+      .timeline li.sad::before {
+        background: var(--memorial);
+        border-color: var(--memorial);
+      }
+      .timeline b {
+        color: var(--oxblood);
+        display: block;
+        font-size: 13.5px;
+      }
+
+      .geo {
+        font-size: 13px;
+        color: var(--ink-soft);
+      }
+
+      /* ---------- footer ---------- */
+      .sources {
+        font-size: 13.5px;
+        color: var(--ink-soft);
+        line-height: 1.7;
+      }
+      .sources a {
+        color: var(--oxblood);
+      }
+      .related {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 14px;
+        margin-top: 12px;
+      }
+      .related a {
+        border: 1px solid var(--gold);
+        padding: 6px 14px;
+        border-radius: 3px;
+        text-decoration: none;
+        font-size: 14px;
+        color: var(--oxblood);
+      }
+      .related a:hover {
+        background: var(--gold);
+        color: #1c2836;
+      }
+
+      /* ---------- responsive ---------- */
+      @media (max-width: 860px) {
+        .hero-body {
+          grid-template-columns: 1fr;
+          gap: 26px;
+        }
+        .docs.two,
+        .pair {
+          grid-template-columns: 1fr;
+        }
+        .timeline {
+          column-count: 1;
+        }
+      }
+      @media (max-width: 720px) {
+        .page-header {
+          position: static;
+          padding: 16px 18px;
+        }
+        .header-inner {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+        .header-inner .subtitle,
+        .print-btn,
+        .home-btn-desktop {
+          display: none;
+        }
+        .home-btn-small {
+          display: inline-block;
+          margin: 0 0 6px;
+          padding: 3px 10px;
+          font-size: 11px;
+        }
+        .wrap {
+          padding: 20px 14px 70px;
+        }
+        .card {
+          padding: 24px 18px;
+          scroll-margin-top: 16px;
+        }
+        .hero-body {
+          padding: 24px 18px 28px;
+        }
+        .hero-scene {
+          height: 170px;
+        }
+        .facts {
+          grid-template-columns: 96px 1fr;
+        }
+        .old-name {
+          font-size: 28px;
+        }
+        h2.sec-title {
+          font-size: 24px;
+        }
+        .intro-ui {
+          right: 14px;
+          bottom: 14px;
+        }
+      }
+
+      @media print {
+        @page {
+          size: A4 portrait;
+          margin: 12mm;
+        }
+        #intro,
+        .bg-art,
+        .side-stitch,
+        .audio-btn,
+        .no-print {
+          display: none !important;
+        }
+        html.intro-on .page {
+          visibility: visible;
+        }
+        body {
+          background: #f4eedb;
+        }
+        .page-header {
+          position: static;
+          box-shadow: none;
+        }
+        .wrap {
+          padding: 10px 0;
+          max-width: none;
+        }
+        .card {
+          box-shadow: none;
+          break-inside: avoid-page;
+        }
+        .hero-scene {
+          height: 150px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ========== shared SVG definitions ========== -->
+    <svg
+      width="0"
+      height="0"
+      style="position: absolute"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <defs>
+        <!-- Podillian-style cross-stitch rhombus ("rozha") -->
+        <pattern id="emb" width="36" height="28" patternUnits="userSpaceOnUse">
+          <path
+            fill="#7c3a3a"
+            d="M12 0h4v4h-4zM8 4h12v4H8zM4 8h20v4H4zM0 12h28v4H0zM4 16h20v4H4zM8 20h12v4H8zM12 24h4v4h-4z"
+          />
+          <rect x="12" y="12" width="4" height="4" fill="#a1802f" />
+          <rect x="30" y="12" width="4" height="4" fill="#2a2116" />
+        </pattern>
+        <pattern
+          id="emb-s"
+          width="36"
+          height="28"
+          patternUnits="userSpaceOnUse"
+          patternTransform="scale(0.5)"
+        >
+          <path
+            fill="#7c3a3a"
+            d="M12 0h4v4h-4zM8 4h12v4H8zM4 8h20v4H4zM0 12h28v4H0zM4 16h20v4H4zM8 20h12v4H8zM12 24h4v4h-4z"
+          />
+          <rect x="12" y="12" width="4" height="4" fill="#a1802f" />
+          <rect x="30" y="12" width="4" height="4" fill="#2a2116" />
+        </pattern>
+        <pattern
+          id="emb-v"
+          width="36"
+          height="28"
+          patternUnits="userSpaceOnUse"
+          patternTransform="rotate(90)"
+        >
+          <path
+            fill="#7c3a3a"
+            d="M12 0h4v4h-4zM8 4h12v4H8zM4 8h20v4H4zM0 12h28v4H0zM4 16h20v4H4zM8 20h12v4H8zM12 24h4v4h-4z"
+          />
+          <rect x="12" y="12" width="4" height="4" fill="#a1802f" />
+          <rect x="30" y="12" width="4" height="4" fill="#2a2116" />
+        </pattern>
+
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f3e7c2" />
+          <stop offset="0.7" stop-color="#e8d29a" />
+          <stop offset="1" stop-color="#d9b97a" />
+        </linearGradient>
+        <radialGradient id="sunGlow">
+          <stop offset="0" stop-color="#fbeeb8" stop-opacity="0.95" />
+          <stop offset="1" stop-color="#fbeeb8" stop-opacity="0" />
+        </radialGradient>
+        <pattern
+          id="wheat"
+          width="26"
+          height="40"
+          patternUnits="userSpaceOnUse"
+        >
+          <path
+            d="M13 40 C13 30 12 18 13 7"
+            stroke="#8a6d24"
+            stroke-width="1.5"
+            fill="none"
+          />
+          <g fill="#c49a3a">
+            <ellipse cx="13" cy="9" rx="2.6" ry="5.5" />
+            <ellipse
+              cx="9.4"
+              cy="15"
+              rx="2.4"
+              ry="5"
+              transform="rotate(-25 9.4 15)"
+            />
+            <ellipse
+              cx="16.6"
+              cy="15"
+              rx="2.4"
+              ry="5"
+              transform="rotate(25 16.6 15)"
+            />
+            <ellipse
+              cx="9.4"
+              cy="23"
+              rx="2.4"
+              ry="5"
+              transform="rotate(-25 9.4 23)"
+            />
+            <ellipse
+              cx="16.6"
+              cy="23"
+              rx="2.4"
+              ry="5"
+              transform="rotate(25 16.6 23)"
+            />
+          </g>
+          <path
+            d="M13 4 V0 M11 5 L8 0 M15 5 L18 0"
+            stroke="#8a6d24"
+            stroke-width="0.9"
+            fill="none"
+          />
+        </pattern>
+
+        <!-- whitewashed hut with thatched roof; origin = bottom-left corner -->
+        <g id="hut">
+          <rect
+            x="0"
+            y="-26"
+            width="64"
+            height="26"
+            fill="#e9ddb9"
+            stroke="#b9a77a"
+          />
+          <polygon
+            points="-7,-24 14,-50 50,-50 71,-24"
+            fill="#7d6430"
+            stroke="#4e3d1a"
+            stroke-width="1.2"
+          />
+          <path
+            d="M-7 -24 H71"
+            stroke="#4e3d1a"
+            stroke-width="3"
+            opacity=".55"
+          />
+          <path
+            d="M6 -34 L22 -48 M20 -30 L36 -48 M34 -30 L50 -48"
+            stroke="#a58a4a"
+            stroke-width="1"
+            fill="none"
+            opacity=".7"
+          />
+          <rect x="44" y="-56" width="7" height="10" fill="#8a7b5b" />
+          <rect x="9" y="-19" width="12" height="11" fill="#3a2a18" />
+          <path
+            d="M15 -19 V-8 M9 -13.5 H21"
+            stroke="#e9ddb9"
+            stroke-width="1"
+          />
+          <rect x="40" y="-21" width="13" height="21" fill="#4a3a27" />
+        </g>
+
+        <g id="willow">
+          <path
+            d="M0 0 C-2 -20 2 -40 0 -58"
+            stroke="#3b2f20"
+            stroke-width="6"
+            fill="none"
+          />
+          <ellipse
+            cx="0"
+            cy="-64"
+            rx="31"
+            ry="20"
+            fill="#6a7447"
+            opacity=".92"
+          />
+          <path
+            d="M-24 -58 q-4 24 -2 44 M-13 -50 q-3 24 -1 42 M0 -46 q0 24 1 42 M13 -50 q3 24 1 42 M24 -58 q4 24 2 44"
+            stroke="#55603a"
+            stroke-width="2"
+            fill="none"
+          />
+        </g>
+
+        <g id="church">
+          <rect x="-38" y="-26" width="30" height="26" fill="#5a4630" />
+          <rect x="8" y="-26" width="30" height="26" fill="#5a4630" />
+          <rect x="-16" y="-44" width="32" height="44" fill="#4a3a27" />
+          <polygon points="-41,-26 -23,-38 -5,-26" fill="#2f2418" />
+          <polygon points="5,-26 23,-38 41,-26" fill="#2f2418" />
+          <polygon points="-20,-44 0,-60 20,-44" fill="#2f2418" />
+          <path
+            d="M-8 -60 C-10 -74 0 -80 0 -92 C0 -80 10 -74 8 -60Z"
+            fill="#3a2c1c"
+          />
+          <path
+            d="M0 -92 v-14 M-5 -99 h10"
+            stroke="#3a2c1c"
+            stroke-width="2"
+            fill="none"
+          />
+          <path
+            d="M-28 -38 C-29 -44 -23 -46 -23 -54 C-23 -46 -17 -44 -18 -38Z"
+            fill="#3a2c1c"
+          />
+          <path
+            d="M18 -38 C17 -44 23 -46 23 -54 C23 -46 29 -44 28 -38Z"
+            fill="#3a2c1c"
+          />
+          <path
+            d="M-23 -54 v-8 M-26 -59 h6 M23 -54 v-8 M20 -59 h6"
+            stroke="#3a2c1c"
+            stroke-width="1.6"
+            fill="none"
+          />
+          <path d="M-5 0 v-14 a5 5 0 0 1 10 0 v14z" fill="#1f160c" />
+          <rect x="-30" y="-18" width="6" height="9" fill="#e8d49a" />
+          <rect x="24" y="-18" width="6" height="9" fill="#e8d49a" />
+        </g>
+
+        <g id="windmill">
+          <polygon points="-17,0 -8,-52 8,-52 17,0" fill="#6a563a" />
+          <polygon points="-10,-52 0,-67 10,-52" fill="#3a2c1c" />
+          <g stroke="#3a2c1c" stroke-width="3" stroke-linecap="round">
+            <path
+              d="M0 -56 L-42 -96 M0 -56 L42 -96 M0 -56 L-42 -16 M0 -56 L42 -16"
+            />
+          </g>
+          <g stroke="#7d6430" stroke-width="1.2" opacity=".8">
+            <path
+              d="M-14 -70 L-24 -60 M14 -70 L24 -60 M-14 -42 L-24 -52 M14 -42 L24 -52"
+            />
+          </g>
+        </g>
+
+        <symbol id="village-scene" viewBox="0 0 1200 280">
+          <rect width="1200" height="280" fill="url(#sky)" />
+          <circle cx="930" cy="96" r="78" fill="url(#sunGlow)" />
+          <circle cx="930" cy="96" r="30" fill="#f7e7b0" opacity=".92" />
+          <g stroke="#5a4630" stroke-width="1.6" fill="none">
+            <path d="M690 62 q6 -7 12 0 q6 -7 12 0" />
+            <path d="M740 84 q5 -6 10 0 q5 -6 10 0" />
+            <path d="M120 70 q5 -6 10 0 q5 -6 10 0" />
+          </g>
+          <path
+            d="M0 190 Q140 140 300 178 T620 168 T920 182 T1200 158 V280 H0Z"
+            fill="#c2b184"
+            opacity=".75"
+          />
+          <path
+            d="M0 214 Q220 176 430 206 T820 200 T1200 196 V280 H0Z"
+            fill="#9b8a5e"
+          />
+          <use href="#windmill" transform="translate(1090 214) scale(.9)" />
+          <use href="#church" transform="translate(300 222)" />
+          <use href="#hut" transform="translate(70 226) scale(.9)" />
+          <use href="#hut" transform="translate(440 228)" />
+          <use href="#hut" transform="translate(780 224) scale(.78)" />
+          <use href="#willow" transform="translate(395 232)" />
+          <use href="#willow" transform="translate(720 230) scale(.85)" />
+          <use href="#willow" transform="translate(1000 228) scale(.7)" />
+          <ellipse
+            cx="600"
+            cy="246"
+            rx="150"
+            ry="13"
+            fill="#a9b9b0"
+            opacity=".75"
+          />
+          <path
+            d="M495 246 h210 M530 251 h140"
+            stroke="#f1ead6"
+            stroke-width="1.5"
+            opacity=".7"
+            fill="none"
+          />
+          <rect y="262" width="1200" height="18" fill="#6d5a35" />
+          <rect
+            y="240"
+            width="1200"
+            height="40"
+            fill="url(#wheat)"
+            opacity=".95"
+          />
+        </symbol>
+      </defs>
+    </svg>
+    <!-- ========== intro video ========== -->
+    <div id="intro" aria-label="Intro video">
+      <video
+        id="introVideo"
+        src="./video/intro.mp4"
+        autoplay
+        muted
+        playsinline
+        preload="auto"
+      ></video>
+      <div id="introBar"></div>
+      <div class="intro-ui">
+        <button id="introSound" class="intro-btn" type="button">
+          🔇 Sound
+        </button>
+        <button id="introSkip" class="intro-btn" type="button">Skip ›</button>
+      </div>
+    </div>
+
+    <!-- ========== decorative fixed background ========== -->
+    <svg
+      class="bg-art"
+      viewBox="0 0 1200 280"
+      preserveAspectRatio="xMidYMax slice"
+      aria-hidden="true"
+    >
+      <use href="#village-scene" width="1200" height="280" />
+    </svg>
+    <svg class="side-stitch left" aria-hidden="true">
+      <rect width="28" height="100%" fill="url(#emb-v)" />
+    </svg>
+    <svg class="side-stitch right" aria-hidden="true">
+      <rect width="28" height="100%" fill="url(#emb-v)" />
+    </svg>
+
+    <div class="page">
+      <header class="page-header">
+        <div class="header-inner">
+          <div>
+            <h1>Hryhorii Ivanovych (Onysymovych) Boniuk</h1>
+            <a class="home-btn home-btn-small no-print" href="../index.html"
+              >⌂ Home</a
+            >
+            <p class="subtitle">
+              1868 – 1919 · village of Nepedivka · biography
+            </p>
+          </div>
+          <div class="header-actions no-print">
+            <a class="home-btn home-btn-desktop" href="../index.html">⌂ Home</a>
+            <button class="print-btn" onclick="window.print()">
+              Save as PDF
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div class="wrap">
+        <!-- ========== HERO ========== -->
+        <section class="card hero" id="top">
+          <svg
+            class="hero-scene"
+            viewBox="0 0 1200 280"
+            preserveAspectRatio="xMinYMax slice"
+            role="img"
+            aria-label="The village of Nepedivka in the 19th century: thatched-roof houses, a wooden church, a windmill and a pond"
+          >
+            <use href="#village-scene" width="1200" height="280" />
+          </svg>
+          <svg class="stitch" aria-hidden="true">
+            <rect width="100%" height="28" fill="url(#emb)" />
+          </svg>
+
+          <div class="hero-body">
+            <div class="person-photo">
+              <div class="photo-frame">
+                <img
+                  src="img/hryhorii.jpg"
+                  alt="Hryhorii Ivanovych (Onysymovych) Boniuk"
+                  onerror="this.parentNode.classList.add('missing')"
+                />
+                <div class="cap">Hryhorii Boniuk</div>
+              </div>
+            </div>
+
+            <div>
+              <p class="old-name">Григорій Іоанниковъ Бонюкъ</p>
+              <h2 class="hero-title">
+                Hryhorii Ivanovych (Onysymovych) Boniuk
+              </h2>
+              <p class="life-dates">
+                25 January 1868 – 30 November (13 December, New Style) 1919
+              </p>
+              <div class="village">
+                village of Nepedivka · Berdychiv county · Kyiv governorate
+              </div>
+              <dl class="facts">
+                <dt>Faith</dt>
+                <dd>Orthodox</dd>
+                <dt>Father</dt>
+                <dd>Иоанній Иоанновъ Бонюкъ (Ivan Ivanovych), born c. 1826</dd>
+                <dt>Mother</dt>
+                <dd>
+                  Марѳа Ивановна Трайдакало (Marfa Ivanivna), born c. 1843
+                </dd>
+                <dt>Wives</dt>
+                <dd>
+                  Mariia Markivna Korniichuk (1890–1907) · Motrona Onufriivna
+                  Hupalo (from 1908)
+                </dd>
+                <dt>Children</dt>
+                <dd>Sevastian, Ihnatii, Uliana, Fevroniia, Petro, Sava</dd>
+              </dl>
+            </div>
+          </div>
+        </section>
+
+        <nav class="toc no-print" aria-label="Contents">
+          <a href="#timeline">Life in dates</a>
+          <a href="#origin">Origins</a>
+          <a href="#birth">Birth and baptism</a>
+          <a href="#status">Social status</a>
+          <a href="#life">Hryhorii's life path</a>
+          <a href="#family">Family circle</a>
+          <a href="#name-mystery">The name mystery</a>
+          <a href="#marriages">Married life</a>
+          <a href="#death">Death</a>
+          <a href="#village">The village at that time</a>
+          <a href="#summary">Summary</a>
+        </nav>
+
+        <!-- ========== TIMELINE ========== -->
+        <section class="card" id="timeline">
+          <h2 class="sec-title">Life in dates</h2>
+          <ol class="timeline">
+            <li>
+              <b>14 May 1867</b>Marriage of his parents — Ivan Boniuk and Marfa
+              Traidakalo
+            </li>
+            <li>
+              <b>25 January 1868</b>Hryhorii is born; baptized the following day
+            </li>
+            <li><b>21 May 1890</b>Marriage to Mariia Markivna Korniichuk</li>
+            <li><b>18–19 December 1891</b>Birth of his first son Sevastian</li>
+            <li><b>23/24 October 1895</b>Birth of son Ihnatii</li>
+            <li>
+              <b>5 November 1895</b>Hryhorii is a witness at the wedding of his
+              sister Feodosiia
+            </li>
+            <li><b>19 December 1900</b>Birth of daughter Uliana</li>
+            <li><b>26 February 1906</b>Birth of daughter Fevroniia</li>
+            <li class="sad">
+              <b>26 November 1907</b>Death of his first wife Mariia
+            </li>
+            <li><b>27 January 1908</b>Marriage to Motrona Onufriivna Hupalo</li>
+            <li class="sad">
+              <b>20 February 1908</b>Death of daughter Fevroniia (aged 2)
+            </li>
+            <li><b>11 January 1909</b>Birth of son Petro</li>
+            <li><b>27 August 1911</b>Birth of son Sava</li>
+            <li class="sad">
+              <b>10 March 1919</b>Death of son Ihnatii in the war
+            </li>
+            <li class="sad">
+              <b>30 November (13 December) 1919</b>Hryhorii dies of typhus
+            </li>
+          </ol>
+        </section>
+
+        <!-- ========== ORIGIN ========== -->
+        <section class="card" id="origin">
+          <h2 class="sec-title">Origins</h2>
+          <div class="pair">
+            <div class="person-card male">
+              <div class="pc-old">Иоанній Иоанновъ Бонюкъ</div>
+              <div class="pc-name">Ivan Ivanovych Boniuk</div>
+              <div class="pc-meta">born c. 1826 · second marriage</div>
+            </div>
+            <div class="person-card female">
+              <div class="pc-old">Марѳа Ивановна Трайдакало</div>
+              <div class="pc-name">Marfa Ivanivna Traidakalo</div>
+              <div class="pc-meta">born c. 1843</div>
+            </div>
+          </div>
+          <p>
+            Hryhorii's parents were married on 14 May 1867. For Ivan this was a
+            second marriage, so it is quite likely that Hryhorii had
+            half-brothers or half-sisters. At the time of the wedding Ivan was
+            41 and Marfa was 24. Hryhorii was the first child of this couple.
+          </p>
+          <p>
+            <b>Groom's witnesses:</b> the brothers Ivan Danylovych Bida and
+            Vasyl Danylovych Bida.<br />
+            <b>Bride's witnesses:</b> Иванъ Яковлевъ Трайдакало and Исаакій
+            Яковлевъ Трайдакало.
+          </p>
+        </section>
+
+        <!-- ========== BIRTH ========== -->
+        <section class="card" id="birth">
+          <h2 class="sec-title">Birth and baptism</h2>
+          <p>
+            Hryhorii was born on 25 January 1868, and was baptized the very next
+            day, 26 January.
+          </p>
+          <ul>
+            <li><b>Godfather:</b> Fedir Mykhailovych</li>
+            <li>
+              <b>Godmother:</b> Ahafiia Ihnativna (wife of Nestor Levchuk)
+            </li>
+            <li><b>Priest:</b> Nykyta Kakovskii</li>
+          </ul>
+
+          <p>
+            Hryhorii lived in a traditional clay house with a thatched roof,
+            standing above the road — directly opposite one of the ponds on the
+            central street
+            <span class="geo"
+              >(approximate coordinates
+              <a
+                href="https://www.openstreetmap.org/?mlat=49.775390&mlon=28.801009#map=18/49.775390/28.801009"
+                target="_blank"
+                rel="noopener noreferrer"
+                >49.775390, 28.801009</a
+              >)</span
+            >. In the mid-20th century a severe fire (apparently deliberate)
+            destroyed this house together with many others that stood along this
+            street at the time.
+          </p>
+
+          <div class="docs two">
+            <a
+              class="doc"
+              href="https://www.familysearch.org/ark:/61903/3:1:3QHK-1W9X-B99Z?view=explore&groupId=TH-7706-163031-3852-31&lang=en"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <figure
+                class="metrick-wide-photo"
+                data-file="img/hryhorii_birth.jpg"
+              >
+                <img
+                  src="img/hryhorii_birth.jpg"
+                  alt="Parish register: Hryhorii's birth record"
+                  onerror="this.parentNode.classList.add('missing')"
+                />
+                <figcaption>
+                  Parish register, birth record · FamilySearch ↗
+                </figcaption>
+              </figure>
+            </a>
+            <a
+              class="doc"
+              href="https://www.familysearch.org/ark:/61903/3:1:3QHK-1W9X-B99Z?view=explore&groupId=TH-7706-163031-3852-31&lang=en"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <figure
+                class="metrick-wide-photo"
+                data-file="img/hryhorii_birth_chreshcheni.jpg"
+              >
+                <img
+                  src="img/hryhorii_birth_chreshcheni.jpg"
+                  alt="Parish register: Hryhorii's godparents"
+                  onerror="this.parentNode.classList.add('missing')"
+                />
+                <figcaption>Godparents record · FamilySearch ↗</figcaption>
+              </figure>
+            </a>
+          </div>
+        </section>
+
+        <!-- ========== STATUS ========== -->
+        <section class="card" id="status">
+          <h2 class="sec-title">Social status</h2>
+          <p>
+            Hryhorii was born into the family of a «слободского обывателя» (a
+            sloboda townsman, a resident of a sloboda). This indicates that the
+            Boniuks were personally free inhabitants of a sloboda, not serfs. In
+            the 19th century such a status had a very clear meaning in the
+            Podolia and Kyiv governorates.
+          </p>
+          <ul>
+            <li>
+              <b>Resident of a sloboda.</b> A "sloboda" was a settlement (or a
+              suburb, or part of a village) whose inhabitants had historically
+              been granted certain privileges — "freedoms" — from taxes or
+              obligations in exchange for settling newly opened lands.
+            </li>
+            <li>
+              <b>Social estate.</b> In mid-19th-century Russian Empire
+              paperwork, the term «слободской обыватель» was close to a petty
+              townsman or a personally free peasant-farmer living in a sloboda.
+            </li>
+            <li>
+              <b>Link to the rent-paying gentry.</b> Very often it was precisely
+              the declassed gentry (former rent-paying tenants, «чиншовики»)
+              living in separate settlements — slobodas — on a landowner's
+              estate who were recorded as «слободских обывателей».
+            </li>
+          </ul>
+          <p>
+            The notion of a "sloboda resident" is directly connected with the
+            migration processes of the 17th–19th centuries. In the 17th–18th
+            centuries Right-Bank Ukraine — in particular Eastern Podolia and the
+            Bratslav region, where Nepedivka is located — suffered constant
+            devastation from wars. Landowners actively invited settlers from
+            other regions — from Volhynia, Galicia, Polesia or neighbouring
+            estates — to found new "slobodas" and revive the local economy.
+          </p>
+        </section>
+
+        <!-- ========== LIFE ========== -->
+        <section class="card" id="life">
+          <h2 class="sec-title">Hryhorii's life path</h2>
+          <ul class="timeline">
+            <li>
+              <b>Around 1873</b>
+              When Hryhorii turns five, his younger sister Feodosiia is born. He
+              probably grows up alongside older half-brothers or half-sisters,
+              with a close relative, Roman, nearby.
+            </li>
+            <li>
+              <b>1890</b>
+              At 22, Hryhorii marries for the first time, to Mariia Markivna
+              Korniichuk. The couple have four children: Sevastian, Ihnatii,
+              Uliana and Fevroniia.
+            </li>
+            <li>
+              <b>5 November 1895</b>
+              Five years after his own wedding, at 27, Hryhorii stands as a
+              witness at his sister Feodosiia's wedding. The groom's witness —
+              Roman Andriiovych Yakymchuk — later becomes godfather to two of
+              Hryhorii's daughters: Uliana (in 1900) and Fevroniia (in 1906).
+            </li>
+            <li class="sad">
+              <b>26 November 1907</b>
+              His wife Mariia dies of tuberculosis, aged 36.
+            </li>
+            <li>
+              <b>25–27 January 1908</b>
+              Shortly after the New Year, on 25 January, Hryhorii celebrates his
+              40th birthday, and just two days later, on 27 January, he marries
+              for the second time, to Matrona Onufriivna Hupalo.
+            </li>
+            <li class="sad">
+              <b>20 February 1908</b>
+              Barely three weeks and three days later, the youngest daughter of
+              Hryhorii and the late Mariia — two-year-old Fevroniia — passes
+              away from a childhood illness, whooping cough.
+            </li>
+            <li>
+              <b>11 January 1909</b>
+              The first child of the second marriage is born — son Petro.
+            </li>
+            <li class="sad">
+              <b>Later</b>
+              Another son, Sava, joins the family, but dies at the age of five
+              months.
+            </li>
+            <li class="sad">
+              <b>1919</b>
+              Hryhorii himself leaves this world, having lived 51 years.
+            </li>
+          </ul>
+        </section>
+
+        <!-- ========== FAMILY ========== -->
+        <section class="card" id="family">
+          <h2 class="sec-title">Family circle and friends</h2>
+
+          <h3 class="sub-title">Introduction</h3>
+          <p>
+            Research in parish registers makes it possible to reconstruct not
+            only the bare dates of births, marriages and deaths, but also the
+            living social environment in which our ancestors spent their lives.
+            In a village community of the late 19th and early 20th century, the
+            choice of wedding witnesses (guarantors), godparents and guardians
+            was never random: these roles were entrusted to the closest blood
+            relatives, trusted co-godparents and long-standing friends of the
+            family. Analysis of the records connected with Hryhorii Boniuk (b.
+            1868) reveals a broad network of inter-family ties that bound
+            several generations of fellow villagers into a close, mutually
+            supportive circle.
+          </p>
+          <p>
+            Since at that time only close people were invited to weddings as
+            witnesses, these records allow us to judge with confidence whom
+            Hryhorii befriended and was related to. He was married twice, and
+            had different witnesses at each wedding.
+          </p>
+
+          <h3 class="sub-title">First marriage, 1890</h3>
+          <p>
+            At his first marriage in 1890, Hryhorii invited two people as the
+            groom's witnesses: <b>Mykhailo Pylypovych Chubatyi</b> and
+            <b>Ivan Kindratovych Hramchuk</b>. It is telling that ties with the
+            Chubatyi family can be traced even earlier. Six years before, in
+            1884, Mykhailo Pylypovych Chubatyi had already acted as a witness on
+            the side of the bride Ustynia Havrylivna Bida, who was marrying
+            Danylo Venediktovych Hupal. At the same 1884 wedding, the witnesses
+            also included Maksym Ivanovych Bida, Stepan Mykhailovych Chubatyi
+            and Maksym Antonovych Sheremeta — surnames that would cross paths
+            with the Boniuk family more than once.
+          </p>
+          <p>
+            Hryhorii's bride in 1890, Mariia, invited from her side
+            <b>Sava Savovych Nechyporuk</b> and
+            <b>Opanas Ivanovych Traidakal</b>. Since Hryhorii's mother (Marfa
+            Ivanivna) also came from the Traidakal clan, here we see an
+            intersection with this family for the second time. The presence of
+            Opanas Ivanovych Traidakal among Mariia's witnesses suggests that
+            Hryhorii's first wife either came from the Traidakal clan herself or
+            was a close relative of theirs. Thus Hryhorii married a girl from
+            the same family circle as his mother.
+          </p>
+
+          <h3 class="sub-title">Second marriage, 1908</h3>
+          <p>
+            It is also interesting to trace Hryhorii's next marriage in 1908,
+            when he wed 22-year-old Matrona Onufriivna Hupalo and invited as
+            witnesses <b>Ivan Ivanovych Bida</b> and
+            <b>Stepan Prokopovych Levchuk</b>. The appearance of the Levchuk
+            surname here is also no coincidence: back in 1868, Hryhorii's own
+            godmother had been Ahafiia Ihnativna (wife of Nestor Levchuk). So,
+            forty years later, the old bond of godparenthood between the Boniuks
+            and the Levchuks showed itself again in the choice of a wedding
+            witness — much as happened with the Bida family.
+          </p>
+          <p>
+            It will be recalled that at the wedding of Hryhorii's father (Ivan
+            Ivanovych Boniuk in 1867) the witnesses were the brothers Ivan
+            Danylovych and Vasyl Danylovych Bida. And the above-mentioned Maksym
+            Ivanovych Bida (a witness at the 1884 wedding) was probably a full
+            brother of Ivan Ivanovych Bida — and a son of the very same Ivan
+            Danylovych Bida from the 1867 marriage. This confirms that the bond
+            between the Boniuk and Bida families was passed down from generation
+            to generation — through godparenthood or through second- or
+            third-cousin kinship.
+          </p>
+          <p>
+            The interweaving between the Bida and Hupal families, traceable
+            between the marriages of 1884 and 1908, is also telling. Twenty-four
+            years before Hryhorii's second marriage, in 1884, Ustynia Havrylivna
+            Bida married Danylo Venediktovych Hupal (with the participation of
+            Maksym Ivanovych Bida), and in 1908 Matrona Onufriivna Hupalo
+            married Hryhorii Boniuk (with Ivan Ivanovych Bida as witness). It is
+            quite likely that Matrona Onufriivna was a niece or close relative
+            of that same Danylo Venediktovych Hupal, so the Bida and Hupal
+            families were already related long before the 1908 wedding.
+          </p>
+          <p>
+            At this second wedding of Hryhorii, the witness on the side of the
+            bride Matrona was <b>Hnat Kalenykovych Boniuk</b>. This indicates
+            that Matrona Hupalo was already connected with another branch of the
+            Boniuks as well.
+          </p>
+          <div class="callout">
+            <p>
+              Thus, these records clearly show how closely family and
+              neighbourly ties were interwoven among the interrelated clans of
+              the Boniuks, Bidas and Traidakals, as well as related families —
+              in particular the Kalenykovych branch, the Hupals, Chubatyis and
+              Levchuks.
+            </p>
+          </div>
+
+          <h3 class="sub-title">Sister Feodosiia and friend Roman Yakymchuk</h3>
+          <p>
+            Hryhorii's younger sister <b>Feodosiia</b>, born around 1873, is
+            also well documented. On 5 November 1895, when Feodosiia married
+            Andrii Fedorov Redchenko (or Radchuk), Hryhorii was a witness on her
+            side. The groom brought his own witness —
+            <b>Roman Andriiovych Yakymchuk</b>. Later Roman Andriiovych
+            Yakymchuk became godfather to two of Hryhorii's daughters —
+            Fevroniia and Uliana. Hryhorii and Roman also witnessed together at
+            other weddings, including that of Dementii Semenovych Traidakal (see
+            <a href="../../traidakalo/index.html">Traidakalo family tree</a>).
+            All this points to truly close and friendly family relations between
+            them.
+          </p>
+          <p>
+            Also, the very fact that Hryhorii was invited as a witness to his
+            sister's wedding shows that Hryhorii and his younger sister
+            Feodosiia were indeed close friends.
+          </p>
+
+          <h3 class="sub-title">Roman Onysymovych Boniuk</h3>
+          <p>
+            Yet another important relative played a key role in the lives of
+            Hryhorii and his descendants — <b>Roman Onysymovych Boniuk</b>.
+            Given that Hryhorii himself appears in documents under two
+            patronymics — both Ivanovych and Onysymovych — Roman may well have
+            been his full brother (although this requires final documentary
+            confirmation, he was certainly a close relative). His figure is
+            shrouded in mystery and surfaces vaguely from time to time in family
+            lore. So far he is recorded in documents only once — as a witness to
+            the death of Hryhorii's daughter Uliana.
+          </p>
+          <p>
+            The depth of Roman's family and personal closeness with Hryhorii is
+            shown by the fact that after Hryhorii's death in 1919 (when he was
+            51) Roman took care of two of his children — 19-year-old Uliana and
+            10-year-old Petro. And after Uliana's death he became guardian of
+            her one-year-old daughter — Hryhorii's granddaughter.
+          </p>
+          <div class="callout mystery">
+            <p>
+              Fellow villagers called Roman "the Magyar" («мадяр»). What lies
+              behind this nickname is not known for certain; the hypothesis of
+              Hungarian (Magyar) ethnic origin looks improbable and remains
+              highly doubtful.
+            </p>
+            <p>
+              In the village environment of the 19th and early 20th century,
+              such nicknames often arose from appearance, clothing, a peculiar
+              manner of speaking, army service, or a joking nickname given by
+              fellow villagers, so most likely this was a conventional or
+              unfounded nickname, and the exact origin of Roman himself has yet
+              to be determined.
+            </p>
+          </div>
+
+          <h3 class="sub-title">Concluding remarks</h3>
+          <p>
+            Thus, the life of Hryhorii Boniuk was woven into a strong network of
+            family and neighbourly relations, in which blood kinship was
+            organically complemented by godparenthood and years-long friendship.
+            Through the records of his two marriages, the wedding of his sister
+            Feodosiia and the baptismal records of his children, a stable clan
+            of families emerges — the Boniuks, Bidas, Traidakals, Hupals,
+            Chubatyis and Yakymchuks — who supported one another at important
+            moments of life for decades. The most vivid evidence of the strength
+            of these ties was the fate of Hryhorii's children and granddaughter
+            after his death in 1919, when guardianship of the orphans was taken
+            on by his close relative Roman Onysymovych Boniuk, proving that in
+            the family of that time, responsibility for one's own did not end
+            even with the passing of the older generation.
+          </p>
+        </section>
+
+        <!-- ========== NAME MYSTERY ========== -->
+        <section class="card" id="name-mystery">
+          <h2 class="sec-title">The mystery of Hryhorii's name</h2>
+          <p>
+            Hryhorii left behind a puzzle that evidently confused people even
+            during his lifetime.
+          </p>
+          <div class="callout mystery">
+            <p>
+              At Hryhorii's birth, his father is recorded as
+              <b>Ivan Ivanovych Boniuk</b>.
+            </p>
+            <p>
+              But in the birth record of his own sister, the father is given as
+              <b>Onysym Onysymovych Boniuk</b>.
+            </p>
+            <p>
+              Later, records about Hryhorii throughout his life give him now as
+              "Ivanovych", now as "Onysymovych". The record of his death gives a
+              double patronymic — <b>Ivanovych (Onysymovych)</b>, which directly
+              points to one and the same person.
+            </p>
+          </div>
+          <p>
+            It is known for certain that this is one and the same Hryhorii. Why
+            he has a double patronymic is not yet known. There are various
+            theories on the matter, but the question requires further research.
+          </p>
+        </section>
+
+        <!-- ========== MARRIAGES ========== -->
+        <section class="card" id="marriages">
+          <h2 class="sec-title">Hryhorii's married life</h2>
+          <p>
+            Remarkably, Hryhorii's biography turned out similar to his father's:
+            both were married twice.
+          </p>
+          <table class="cmp">
+            <thead>
+              <tr>
+                <th></th>
+                <th>Ivan (father)</th>
+                <th>Hryhorii (son)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Age at second marriage</td>
+                <td>41 years</td>
+                <td>40 years</td>
+              </tr>
+              <tr>
+                <td>Age at first wife's death</td>
+                <td>37 years</td>
+                <td>36 years</td>
+              </tr>
+              <tr>
+                <td>Cause of first wife's death</td>
+                <td>tuberculosis</td>
+                <td>tuberculosis</td>
+              </tr>
+              <tr>
+                <td>Age difference with second wife</td>
+                <td>17 years</td>
+                <td>18 years</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3 class="sub-title" id="marriage-1">
+            First wife — Mariia Markivna Korniichuk
+          </h3>
+          <div class="pair">
+            <div class="person-card female">
+              <div class="pc-name">Mariia Markivna Korniichuk</div>
+              <div class="pc-meta">27.06.1868 – 26.11.1907</div>
+              <div class="haplo">mtDNA: T2a1a</div>
+            </div>
+            <div class="person-card male">
+              <div class="pc-name">Marriage 21 May 1890</div>
+              <div class="pc-meta">
+                The bride's family — on the page
+                <a
+                  href="../../korniichuk/korniychuk.html"
+                  style="color: #f3e5ab"
+                  >Korniichuk family tree</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="docs">
+            <a
+              class="doc"
+              href="https://www.familysearch.org/ark:/61903/3:1:3QHN-5W9F-S9QF?view=explore&groupId=TH-7706-163031-3855-24&lang=en"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <figure
+                class="metrick-wide-photo"
+                data-file="img/hryhorii_first_marriage.jpg"
+              >
+                <img
+                  src="img/hryhorii_first_marriage.jpg"
+                  alt="Parish register: Hryhorii's first marriage"
+                  onerror="this.parentNode.classList.add('missing')"
+                />
+                <figcaption>
+                  Parish register, 1890 marriage record · FamilySearch ↗
+                </figcaption>
+              </figure>
+            </a>
+          </div>
+          <p><b>Wedding witnesses (1890):</b></p>
+          <ul>
+            <li>
+              <b>For the groom:</b> Mykhailo Pylypovych Chubatyi (see
+              <a href="../../chubatyi/index.html">Chubatyi family tree</a>),
+              Ivan Kindratovych Hramchuk.
+            </li>
+            <li>
+              <b>For the bride:</b> Sava Savovych Nechyporuk, Opanas Ivanovych
+              Traidakalo.
+            </li>
+          </ul>
+          <p style="font-style: italic; color: var(--ink-soft)">
+            The participation of Opanas Traidakal among the bride's witnesses is
+            yet another proof of the close family and neighbourly ties between
+            the Boniuks and the Traidakals in Nepedivka.
+          </p>
+
+          <h3 class="sub-title">Children from the first marriage</h3>
+          <div class="kids">
+            <div class="kid">
+              <h4>Sevastian</h4>
+              <div class="kd">born 18, baptized 19 December 1891</div>
+              <div>
+                Godfather: Sava<br />Godmother: Pelahiia Ivanivna, wife of
+                Prokop Levchuk
+              </div>
+              <div class="kn">
+                Little is known so far about Sevastian's life.
+              </div>
+            </div>
+            <div class="kid war">
+              <h4>Ihnatii</h4>
+              <div class="kd">23/24.10.1895 – 10.03.1919</div>
+              <div>
+                Godfather: Zakharii Markovych Korniichuk (Mariia's brother)<br />Godmother:
+                Pelahiia Ivanivna, wife of Prokop Levchuk
+              </div>
+              <div class="kn">Died during the First World War.</div>
+            </div>
+            <div class="kid f">
+              <h4>Uliana</h4>
+              <div class="kd">19.12.1900 – 1923</div>
+              <div>
+                Godfather: Roman Andriiovych Yakymchuk<br />Godmother: Yevdokiia
+                Fedorivna, wife of Yukhym Polishchuk
+              </div>
+            </div>
+            <div class="kid f">
+              <h4>Fevroniia</h4>
+              <div class="kd">26.02.1906 – 20.02.1908</div>
+              <div>
+                Godfather: Roman Andriiovych Yakymchuk<br />Godmother: Yevdokiia
+                Ivanova (Yakymchuk), wife of Vasyl Traidakal
+              </div>
+              <div class="kn">Died of whooping cough.</div>
+            </div>
+          </div>
+
+          <h3 class="sub-title" id="marriage-2">
+            Second wife — Motrona Onufriivna Hupalo
+          </h3>
+          <div class="pair">
+            <div class="person-card female">
+              <div class="pc-name">Motrona Onufriivna Hupalo</div>
+              <div class="pc-meta">born c. 1886</div>
+            </div>
+            <div class="person-card male">
+              <div class="pc-name">Marriage 27 January 1908</div>
+              <div class="pc-meta">
+                2 months after Mariia's death (26.11.1907)
+              </div>
+            </div>
+          </div>
+          <div class="docs">
+            <a
+              class="doc"
+              href="https://www.familysearch.org/ark:/61903/3:1:3QHK-GW9X-LSND-5?view=explore&groupId=TH-7792-163341-68775-21&lang=en"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <figure
+                class="metrick-wide-photo"
+                data-file="img/hryhorii_second_marriage.jpg"
+              >
+                <img
+                  src="img/hryhorii_second_marriage.jpg"
+                  alt="Parish register: Hryhorii's second marriage"
+                  onerror="this.parentNode.classList.add('missing')"
+                />
+                <figcaption>
+                  Parish register, 1908 marriage record · FamilySearch ↗
+                </figcaption>
+              </figure>
+            </a>
+          </div>
+          <p><b>Wedding witnesses (1908):</b></p>
+          <ul>
+            <li>
+              <b>For the groom:</b> Ivan Ivanovych Bida, Stepan Prokopovych
+              Levchuk.
+            </li>
+            <li>
+              <b>For the bride:</b> Hnat Kalenykovych Boniuk, Kyrylo
+              Fedosiiovych Tyden.
+            </li>
+          </ul>
+          <p style="font-style: italic; color: var(--ink-soft)">
+            Ivan Ivanovych Bida (very likely a son of that same witness Ivan
+            Danylovych Bida from 1867). The bond between the Boniuk and Bida
+            families was inherited from parents by children (godparenthood or
+            second/third-cousin kinship).
+          </p>
+
+          <p>
+            Right after the wedding, the following month, his two-year-old
+            daughter Fevroniia dies.
+          </p>
+
+          <h3 class="sub-title">Children from the second marriage</h3>
+          <div class="kids">
+            <div class="kid">
+              <h4>Petro</h4>
+              <div class="kd">11.01.1909 – 03.03.1997</div>
+              <div>
+                Godparents: Mykhailo Pavlovych Baranchuk; Uliana Lukianivna
+                (wife of Fedosii Polishchuk)
+              </div>
+            </div>
+            <div class="kid">
+              <h4>Sava</h4>
+              <div class="kd">
+                27.08.1911 – 04.02.1912
+                <span
+                  class="sic"
+                  title="The year of death in the record is most likely 1912: the child lived 5 months"
+                ></span>
+              </div>
+              <div class="kn">
+                Died aged 5 months of a cold («отъ простуды»).
+              </div>
+            </div>
+          </div>
+          <p style="margin-top: 18px">
+            Motrona's fate requires further research.
+          </p>
+        </section>
+
+        <!-- ========== DEATH ========== -->
+        <section class="card" id="death">
+          <h2 class="sec-title">Death</h2>
+          <p>
+            Hryhorii died of typhus at the age of 51 — on 30 November (13
+            December, New Style) 1919.
+          </p>
+          <div class="docs">
+            <a
+              class="doc"
+              href="https://www.familysearch.org/ark:/61903/3:1:3QHJ-9W3W-5ZD3-7?view=explore&groupId=TH-7772-163420-1914-49&lang=en"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <figure
+                class="metrick-wide-photo"
+                data-file="img/hryhorii_death.jpg"
+              >
+                <img
+                  src="img/hryhorii_death.jpg"
+                  alt="Parish register: Hryhorii's death record"
+                  onerror="this.parentNode.classList.add('missing')"
+                />
+                <figcaption>
+                  Parish register, death record · FamilySearch ↗
+                </figcaption>
+              </figure>
+            </a>
+          </div>
+          <p>
+            From April 1919 into 1920 a severe typhus epidemic raged: nearly
+            every second person it struck died. Hryhorii, sadly, was one of
+            those whom the disease did not spare. In total, at least 106 people
+            died of typhus in Nepedivka in 1919–1920.
+          </p>
+          <div class="callout">
+            <p>
+              That year was tragic for the whole family, and Hryhorii's
+              premature death affected the fate of later generations. His son
+              Petro was only 10 at the time, Uliana almost 19. And one of his
+              elder sons, Ihnatii, a few months earlier — on 10 March 1919 — had
+              died of a war wound at the age of 23.
+            </p>
+            <p>
+              What became of Hryhorii's second wife, Matrona Onufriivna Hupalo,
+              is currently unknown. After her disappearance (or death),
+              guardianship of the children was taken on by Roman Onysymovych
+              Boniuk.
+            </p>
+          </div>
+        </section>
+
+        <!-- ========== VILLAGE ========== -->
+        <section class="card" id="village">
+          <h2 class="sec-title">The village at that time</h2>
+
+          <h3 class="sub-title">Owner and population</h3>
+          <p>
+            The village belonged to the retired lieutenant Konstantin Mazaraki
+            (Roman Catholic, born 1825), who inherited it from his father
+            Kazymyr Yosypovych. The vast majority of people were Orthodox.
+            According to L. Pokhylevych's «Сказанія о населенныхъ мѣстностяхъ
+            Кіевской губерніи» ("Accounts of the Settlements of the Kyiv
+            Governorate"), in 1864 the village had 846 Orthodox inhabitants, 7
+            Roman Catholics and 8 Jews.
+          </p>
+
+          <h3 class="sub-title">The Church of St. Nicholas</h3>
+          <p>
+            Parishioners attended the Church of St. Nicholas — a wooden, very
+            old (decrepit) church of the 6th class; it owned 47 desiatinas of
+            land and was built in 1736. Classes determined a church's level of
+            funding and the number of clergy on its staff; the 6th and 7th
+            classes were considered the lowest, entitled by the staff list to
+            only two clergymen. This was a typical low-budget village parish
+            with a standard minimal staff and modest state support.
+          </p>
+          <p>
+            The church stood on the site of today's central park near the Alley
+            of Glory
+            <span class="geo"
+              >(<a
+                href="https://www.openstreetmap.org/?mlat=49.778005&mlon=28.804440#map=18/49.778005/28.804440"
+                target="_blank"
+                rel="noopener noreferrer"
+                >49.778005, 28.804440</a
+              >)</span
+            >. For the residents of Nepedivka in the 19th and early 20th
+            century, this small, poor parish played a decisive role:
+          </p>
+          <ul>
+            <li>
+              <b>The only body recording life events (civil registry).</b> In
+              this decrepit building, the births, baptisms, marriages and deaths
+              of all 846+ Orthodox inhabitants of the village were registered.
+            </li>
+            <li>
+              <b>Centre of social life and cohesion.</b> In a 6th-class parish
+              with a staff of two clergy (a priest and a psalmist/deacon), the
+              church was the only place where practically the whole village
+              gathered every Sunday and on holidays. Next to it, orders of the
+              volost were announced, village matters were decided and fairs were
+              held.
+            </li>
+            <li>
+              <b>Spiritual centre in a Catholic estate.</b> Since the landowner
+              Konstantin Kazymyrovych Mazaraki and his family were Roman
+              Catholics, the Church of St. Nicholas served the peasants as the
+              main focus for preserving their own Orthodox and Ukrainian
+              cultural identity.
+            </li>
+          </ul>
+          <div class="callout">
+            <p>
+              The wooden Church of St. Nicholas, built in 1736, was dismantled /
+              destroyed in the Soviet era (the 1930s) during the mass
+              anti-religious campaign (the "godless five-year plan").
+            </p>
+          </div>
+        </section>
+
+        <!-- ========== SUMMARY ========== -->
+        <section class="card" id="summary">
+          <h2 class="sec-title">Summary of the genealogical research</h2>
+
+          <h3 class="sub-title" style="margin-top: 0">
+            What has been established
+          </h3>
+          <ul>
+            <li>
+              <b>The person.</b> Hryhorii Ivanovych (Onysymovych) Boniuk
+              (25.01.1868 – 30.11.1919) — the first child from the second
+              marriage of Ivan Boniuk and Marfa Traidakalo, a personally free
+              «слободской обыватель» from Nepedivka. He lived 51 years.
+            </li>
+            <li>
+              <b>Family.</b> Two marriages — to Mariia Korniichuk (1890–1907)
+              and Motrona Hupalo (from 1908) — and six known children. Two of
+              them died in childhood (Fevroniia, Sava), Ihnatii died at 23,
+              Uliana lived to 22–23, and Sevastian's fate is unknown. Petro
+              lived longest of all (1909–1997). At the time of Hryhorii's death,
+              only Uliana and Petro were definitely among the living.
+            </li>
+            <li>
+              <b>Network of ties.</b> The names in the registers repeat within
+              one circle of families: the Traidakals (mother, witnesses,
+              Opanas), the Korniichuks (wife and her brother Zakharii as
+              godfather), the Yakymchuks (Roman Andriiovych — witness at
+              Feodosiia's wedding, later godfather of two daughters), the
+              Levchuks (godmothers of Hryhorii, Sevastian and Ihnatii), the
+              Polishchuks and Baranchuks. Godparents and witnesses were chosen
+              from the same handful of families — a close neighbourly community.
+            </li>
+            <li>
+              <b>The patronymic paradox.</b> "Ivanovych" and "Onysymovych" in
+              one person — a documented fact for which there is still no
+              explanation.
+            </li>
+            <li>
+              <b>Parallels with his father.</b> Both were married twice, both
+              were widowed by tuberculosis and both remarried at 40–41 with an
+              age difference of 17–18 years.
+            </li>
+            <li>
+              <b>Context.</b> His death came at the height of the 1919–1920
+              typhus epidemic, and the family endured a whole series of losses —
+              from children's deaths to a son killed in the war.
+            </li>
+          </ul>
+
+          <h3 class="sub-title">Open questions</h3>
+          <ul>
+            <li>
+              Why does Hryhorii have a double patronymic — Ivanovych
+              (Onysymovych)?
+            </li>
+            <li>
+              Did Ivan Boniuk have children from his first marriage (Hryhorii's
+              half-brothers and half-sisters)?
+            </li>
+            <li>
+              Who were the brothers Ivan and Vasyl Danylovych Bida — witnesses
+              at his parents' wedding?
+            </li>
+            <li>What became of Sevastian (b. 1891) and Motrona Hupalo?</li>
+          </ul>
+
+          <div class="related no-print">
+            <a href="../index.html">⌂ Boniuk family tree</a>
+            <a href="../../korniichuk/korniychuk.html"
+              >Korniichuk family tree</a
+            >
+            <a href="../../traidakalo/index.html">Traidakalo family tree</a>
+            <a href="../../chubatyi/index.html">Chubatyi family tree</a>
+          </div>
+        </section>
+
+        <svg
+          class="stitch small"
+          aria-hidden="true"
+          style="margin-bottom: 14px"
+        >
+          <rect width="100%" height="14" fill="url(#emb-s)" />
+        </svg>
+        <p class="sources">
+          Sources: parish registers of the village of Nepedivka (birth record
+          1868, marriages 1890 and 1908, death 1919), FamilySearch; L.
+          Pokhylevych, «Сказанія о населенныхъ мѣстностяхъ Кіевской губерніи».
+          The biography will be gradually expanded.
+        </p>
+      </div>
+    </div>
+    <audio id="narration" src="./audio/hryhorii_en.mp3" preload="auto"></audio>
+    <button id="audioBtn" class="audio-btn" type="button" hidden>
+      ▶ Listen to the audio
+    </button>
+    <script>
+      (function () {
+        var html = document.documentElement;
+        var intro = document.getElementById("intro");
+        var v = document.getElementById("introVideo");
+        var skip = document.getElementById("introSkip");
+        var snd = document.getElementById("introSound");
+        var bar = document.getElementById("introBar");
+        var page = document.querySelector(".page");
+        var done = false;
+
+        // новий блок аудіоозвучки
+        var audio = document.getElementById("narration");
+        var audioBtn = document.getElementById("audioBtn");
+
+        var audio = document.getElementById("narration");
+        var audioBtn = document.getElementById("audioBtn");
+        var NAME_DELAY = 2000; // затримка перед стартом озвучки, мс
+        var narrationTimer = null;
+        var narrationStarted = false;
+
+        function startNarration() {
+          if (narrationStarted) return;
+          narrationStarted = true;
+          narrationTimer = setTimeout(function () {
+            narrationTimer = null;
+            var p = audio.play();
+            if (p && p.then) {
+              p.then(function () {
+                audioBtn.hidden = false;
+                audioBtn.textContent = "⏸ Pause";
+              }).catch(function () {
+                // браузер заблокував автозапуск: покажемо кнопку
+                narrationStarted = false;
+                audioBtn.hidden = false;
+                audioBtn.textContent = "▶ Listen to the audio";
+              });
+            }
+          }, NAME_DELAY);
+        }
+
+        audioBtn.addEventListener("click", function () {
+          clearTimeout(narrationTimer);
+          narrationTimer = null;
+          if (audio.paused) {
+            audio.play();
+            audioBtn.textContent = "⏸ Pause";
+          } else {
+            audio.pause();
+            audioBtn.textContent = "▶ Listen to the audio";
+          }
+        });
+
+        audio.addEventListener("ended", function () {
+          audioBtn.textContent = "▶ Listen again";
+          audio.currentTime = 0;
+        });
+
+        // кінець нового блоку аудіоозвучки
+
+        function reveal() {
+          if (done) return;
+          done = true;
+          try {
+            v.pause();
+          } catch (e) {}
+          intro.classList.add("hide");
+          html.classList.remove("intro-on");
+          page.classList.add("entered");
+          window.scrollTo(0, 0);
+          startNarration();
+          if (location.hash.length > 1) {
+            var t = document.getElementById(
+              decodeURIComponent(location.hash.slice(1)),
+            );
+            if (t) t.scrollIntoView();
+          }
+          setTimeout(function () {
+            intro.style.display = "none";
+            v.removeAttribute("src");
+            v.load();
+          }, 950);
+        }
+
+        skip.addEventListener("click", reveal);
+        v.addEventListener("ended", reveal);
+        v.addEventListener("error", reveal);
+        v.addEventListener("timeupdate", function () {
+          if (v.duration)
+            bar.style.width = (v.currentTime / v.duration) * 100 + "%";
+        });
+        snd.addEventListener("click", function () {
+          v.muted = !v.muted;
+          snd.textContent = v.muted ? "🔇 Sound" : "🔊 Sound";
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") reveal();
+        });
+        var p = v.play();
+        if (p && p.catch) p.catch(reveal);
+        setTimeout(function () {
+          if (!done && v.readyState < 2) reveal();
+        }, 6000);
+      })();
+    </script>
+  </body>
+</html>
